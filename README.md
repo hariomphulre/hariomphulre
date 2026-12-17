@@ -53,7 +53,7 @@
   <tbody>
     <tr>
       <td valign="top">
-        <img src="https://skillicons.dev/icons?i=c,cpp,ts,js,py&perline=3" alt="Languages" />
+        <img src="https://skillicons.dev/icons?i=c,cpp,ts,js&perline=3" alt="Languages" />
       </td>
       <td valign="top">
         <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tailwind&perline=3" alt="Frameworks" />
