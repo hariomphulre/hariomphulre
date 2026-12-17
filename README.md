@@ -23,7 +23,7 @@
 
 <h1></h1>
 
-### DSA Coding Profiles
+### Competitive Programming Profiles
 <div style="
   display: flex;
   flex-direction: row;
