@@ -56,7 +56,7 @@
         <img src="https://skillicons.dev/icons?i=c,cpp,ts,js,py&perline=3" alt="Languages" />
       </td>
       <td valign="top">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tailwind,fastapi&perline=3" alt="Frameworks" />
+        <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tailwind&perline=3" alt="Frameworks" />
       </td>
       <td valign="top">
         <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases" /><br>
