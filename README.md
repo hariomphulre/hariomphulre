@@ -60,11 +60,10 @@
       </td>
       <td valign="top">
         <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases" /><br>
-        <img src="https://skillicons.dev/icons?i=redis" alt="Databases" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clickhouse/clickhouse-original.svg" width="48" height="48" alt="ClickHouse" /><br>
-        <img src="https://skillicons.dev/icons?i=cassandra" alt="Databases" /><br>
+        <img src="https://skillicons.dev/icons?i=redis,cassandra" alt="Databases" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clickhouse/clickhouse-original.svg" width="48" height="48" alt="ClickHouse" /><br>
       </td>
       <td valign="top">
-        <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,git,githubactions,linux,postman,rabbitmq,kafka&perline=3" alt="DevOps" />
+        <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,git,githubactions,linux,postman,rabbitmq,kafka,terraform&perline=3" alt="DevOps" />
       </td>
     </tr>
   </tbody>
