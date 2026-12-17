@@ -39,7 +39,7 @@
 
 <h1></h1>
 
-### Skills
+### Technical Skills
 
 <table>
   <thead>
