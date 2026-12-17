@@ -23,7 +23,7 @@
 
 <h1></h1>
 
-### Coding Profiles
+### DSA Coding Profiles
 <div style="
   display: flex;
   flex-direction: row;
