@@ -14,7 +14,7 @@
 
 ### About Me
 
-- Full Stack Dev · Distributed Backend Engineer · System Design                        
+- Full Stack Dev  ·  Distributed Backend Engineer  ·  System Design                        
 - 5x Hackathon + Codeathon Winner
 - 1000+ DSA Problems Solved, Top 7.6% @Leetcode            
 - Manage & Deploy Projects on VPS
