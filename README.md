@@ -69,6 +69,16 @@
   </tbody>
 </table>
 
+<h1></h1>
+
+### Recognition
+
+- 3rd place in National Level Hackathon , Project (Signal-X) 
+- Ed-Tech Domain Winner in National Level Hackathon, Project (NeuroBloom)
+- Top 5 in International Level Hackathon, Project (Farmmate) 
+- 2nd Place in DSA Coding Competition - Certificate
+- 3rd Place in DSA Coding Competition - Certificate
+- Opensource Contributor @IEEE SUMMER OF CODE - Certificate
 
 <h1></h1>
 
