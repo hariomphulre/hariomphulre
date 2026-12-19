@@ -71,7 +71,7 @@
 
 <h1></h1>
 
-### Recognitions
+### Recognition
 
 - **3rd** place in National Level Hackathon, Project - **[Signal-X](https://github.com/hariomphulre/Smart-Traffic-Control-and-Surveillance-System-v2)** &nbsp;•&nbsp; [Live](https://signal-x.hariomphulre.tech) &nbsp;•&nbsp; [Certificate](https://drive.google.com/drive/folders/1bUxnKoEC7JbnAYehUUXqNG9tVbiZG_QY?usp=sharing)
 - **Top 5** in International Level Hackathon, Project - **[Farmmate](https://github.com/hariomphulre/Smart-and-Climate-Resilient-Agriculture)** &nbsp;•&nbsp; [Live](https://farmmate.hariomphulre.tech) &nbsp;•&nbsp; [Certificate](https://drive.google.com/drive/folders/15tGBJKW4cR_JdU3yjzxTm675RWn4kmYr?usp=sharing)
@@ -82,7 +82,7 @@
 
 <h1></h1>
 
-### Top Contributions
+### Top Contribution
 
 <img src="https://api.iconify.design/octicon/repo-16.svg?color=%238b949e" width="16" height="16" alt="repo" />  Merged a pull request in **[nlohmann/json](https://github.com/nlohmann/json)** &nbsp;•&nbsp; May 11, 2026
 > <img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%238250df" width="16" height="16" alt="merged" /> &nbsp; **[Fix GCC C++20 modules compilation #5103](https://github.com/nlohmann/json/pull/5164)**
