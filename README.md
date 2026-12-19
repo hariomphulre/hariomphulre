@@ -73,12 +73,12 @@
 
 ### Recognitions
 
-- **3rd** place in National Level Hackathon , Project (Signal-X) 
-- Ed-Tech **Domain Winner** in National Level Hackathon, Project (NeuroBloom)
-- **Top 5** in International Level Hackathon, Project (Farmmate) 
-- **2nd** place in DSA Coding Competition - Certificate
-- **3rd** place in DSA Coding Competition - Certificate
-- Opensource Contributor @IEEE Summer of Code - Certificate
+- **3rd** place in National Level Hackathon, Project - [Signal-X](https://github.com/hariomphulre/Smart-Traffic-Control-and-Surveillance-System-v2), [Live](https://signal-x.hariomphulre.tech), [Certificate](https://drive.google.com/drive/folders/1bUxnKoEC7JbnAYehUUXqNG9tVbiZG_QY?usp=sharing)
+- **Top 5** in International Level Hackathon, Project - [Farmmate](https://github.com/hariomphulre/Smart-and-Climate-Resilient-Agriculture), [Live](https://farmmate.hariomphulre.tech), [Certificate](https://drive.google.com/drive/folders/15tGBJKW4cR_JdU3yjzxTm675RWn4kmYr?usp=sharing)
+- Ed-Tech **Domain Winner** in National Level Hackathon, Project - [NeuroBloom](https://github.com/hariomphulre/three-lazy-inceptia26.git), [Live](https://neuro-bloom-pi.vercel.app/), [Certificate](https://drive.google.com/drive/folders/1IyFL--OjF-kXSXeoNbazWmnPMF6NsazK?usp=sharing)
+- **2nd** place in DSA Coding Competition - [Certificate](https://drive.google.com/drive/folders/1SDAFHAH0ToSAGbZBl4IW9HJLkV3MehVx?usp=sharing)
+- **3rd** place in DSA Coding Competition - [Certificate](https://drive.google.com/drive/folders/1JXduxJ3oERkc40lril1hJs4Qf34Umqya?usp=sharing)
+- Opensource Contributor @IEEE Summer of Code - [Certificate](https://drive.google.com/file/d/1XG5wU4PSNf7p4PDrWJcO3V5r7_17yqHv/view?usp=sharing)
 
 <h1></h1>
 
